@@ -1463,6 +1463,881 @@
     "retrievedAt": "2026-11-22"
   },
   {
+    "doi": "10.82417/g670-1z81",
+    "title": "Impact of hydrogen-diesel dual fuel combustion on the performance of aftertreatment system in heavy duty commercial truck",
+    "publisher": "Espace ÉTS (ETS)",
+    "authors": [
+      "Mumtaz, Zarqoon",
+      "Reza Farzam",
+      "Mang Guan"
+    ],
+    "institution": null,
+    "year": 2025,
+    "publishedDate": "2025-11-29",
+    "originalUrl": "https://doi.org/10.82417/g670-1z81",
+    "metadataUrl": "https://api.openalex.org/works/W7116117362",
+    "abstractInvertedIndex": {
+      "Diesel": [
+        0,
+        123,
+        128
+      ],
+      "engines": [
+        1
+      ],
+      "are": [
+        2
+      ],
+      "widely": [
+        3
+      ],
+      "used": [
+        4
+      ],
+      "in": [
+        5,
+        75,
+        109,
+        169,
+        298,
+        331,
+        354,
+        365,
+        371
+      ],
+      "heavy-duty": [
+        6,
+        77
+      ],
+      "commercial": [
+        7,
+        78
+      ],
+      "vehicles": [
+        8
+      ],
+      "due": [
+        9,
+        316
+      ],
+      "to": [
+        10,
+        22,
+        42,
+        174,
+        248,
+        255,
+        280,
+        317,
+        341,
+        363
+      ],
+      "their": [
+        11
+      ],
+      "performance,": [
+        12,
+        90
+      ],
+      "efficiency": [
+        13
+      ],
+      "and": [
+        14,
+        32,
+        49,
+        61,
+        112,
+        132,
+        146,
+        156,
+        184,
+        193,
+        201,
+        204,
+        236,
+        274,
+        349,
+        374
+      ],
+      "reliability.": [
+        15
+      ],
+      "They": [
+        16
+      ],
+      "use": [
+        17
+      ],
+      "exhaust": [
+        18,
+        59,
+        181,
+        251
+      ],
+      "aftertreatment": [
+        19
+      ],
+      "systems": [
+        20
+      ],
+      "(EATS)": [
+        21
+      ],
+      "limit": [
+        23
+      ],
+      "emissions": [
+        24,
+        207
+      ],
+      "of": [
+        25,
+        72,
+        85,
+        121,
+        153,
+        164,
+        223,
+        258,
+        286,
+        288,
+        338
+      ],
+      "harmful": [
+        26
+      ],
+      "pollutants": [
+        27
+      ],
+      "including": [
+        28
+      ],
+      "hydrocarbons,": [
+        29
+      ],
+      "CO,": [
+        30
+      ],
+      "PM,": [
+        31
+      ],
+      "NOx.": [
+        33
+      ],
+      "To": [
+        34,
+        81
+      ],
+      "reduce": [
+        35
+      ],
+      "GHG": [
+        36
+      ],
+      "emissions,": [
+        37
+      ],
+      "hydrogen": [
+        38
+      ],
+      "can": [
+        39
+      ],
+      "be": [
+        40,
+        281
+      ],
+      "added": [
+        41
+      ],
+      "the": [
+        43,
+        70,
+        73,
+        83,
+        165,
+        180,
+        188,
+        210,
+        224,
+        227,
+        234,
+        238,
+        241,
+        262,
+        266,
+        284,
+        289,
+        294,
+        299,
+        306,
+        323,
+        355,
+        359,
+        372,
+        378,
+        394
+      ],
+      "intake": [
+        44
+      ],
+      "air,": [
+        45
+      ],
+      "reducing": [
+        46
+      ],
+      "diesel": [
+        47,
+        111,
+        145,
+        307
+      ],
+      "consumption": [
+        48
+      ],
+      "CO2": [
+        50
+      ],
+      "emissions.": [
+        51
+      ],
+      "The": [
+        52,
+        118,
+        138,
+        244,
+        270,
+        333,
+        352,
+        381
+      ],
+      "hydrogen-diesel": [
+        53
+      ],
+      "dual": [
+        54
+      ],
+      "fuel": [
+        55
+      ],
+      "(H2-DF)": [
+        56
+      ],
+      "combustion": [
+        57
+      ],
+      "impact": [
+        58,
+        84
+      ],
+      "composition": [
+        60,
+        183
+      ],
+      "temperature.": [
+        62
+      ],
+      "This": [
+        63
+      ],
+      "study": [
+        64
+      ],
+      "investigates": [
+        65
+      ],
+      "how": [
+        66
+      ],
+      "these": [
+        67
+      ],
+      "changes": [
+        68
+      ],
+      "influence": [
+        69,
+        390
+      ],
+      "performance": [
+        71,
+        194,
+        340
+      ],
+      "EATS": [
+        74,
+        88,
+        119,
+        225,
+        264,
+        360
+      ],
+      "a": [
+        76,
+        91,
+        96,
+        106,
+        122,
+        127,
+        133
+      ],
+      "truck": [
+        79
+      ],
+      "application.": [
+        80
+      ],
+      "assess": [
+        82,
+        175
+      ],
+      "H2-DF": [
+        86,
+        113,
+        147,
+        300,
+        329
+      ],
+      "on": [
+        87,
+        105
+      ],
+      "system": [
+        89,
+        102,
+        252,
+        350
+      ],
+      "Freightliner": [
+        92
+      ],
+      "Cascadia": [
+        93
+      ],
+      "equipped": [
+        94
+      ],
+      "with": [
+        95,
+        149
+      ],
+      "Hydra": [
+        97
+      ],
+      "Energy": [
+        98
+      ],
+      "Corp.": [
+        99
+      ],
+      "co-combustion": [
+        100
+      ],
+      "fueling": [
+        101
+      ],
+      "was": [
+        103,
+        140,
+        167,
+        296,
+        325,
+        361
+      ],
+      "tested": [
+        104,
+        141
+      ],
+      "chassis": [
+        107
+      ],
+      "dynamometer": [
+        108
+      ],
+      "both": [
+        110,
+        143
+      ],
+      "modes": [
+        114
+      ],
+      "under": [
+        115,
+        142,
+        393
+      ],
+      "steady-state": [
+        116,
+        214
+      ],
+      "conditions.": [
+        117,
+        215,
+        397
+      ],
+      "consisted": [
+        120
+      ],
+      "oxidation": [
+        124
+      ],
+      "catalyst": [
+        125
+      ],
+      "(DOC),": [
+        126
+      ],
+      "Particulate": [
+        129
+      ],
+      "Filter": [
+        130
+      ],
+      "(DPF),": [
+        131
+      ],
+      "Selective": [
+        134
+      ],
+      "Catalytic": [
+        135
+      ],
+      "Reduction": [
+        136
+      ],
+      "(SCR).": [
+        137
+      ],
+      "vehicle": [
+        139
+      ],
+      "conventional": [
+        144
+      ],
+      "operation,": [
+        148
+      ],
+      "constant": [
+        150
+      ],
+      "engine": [
+        151,
+        211,
+        267
+      ],
+      "speed": [
+        152
+      ],
+      "1200": [
+        154
+      ],
+      "RPM": [
+        155
+      ],
+      "200": [
+        157
+      ],
+      "N-m": [
+        158
+      ],
+      "shaft": [
+        159
+      ],
+      "torque.": [
+        160
+      ],
+      "A": [
+        161
+      ],
+      "corresponding": [
+        162
+      ],
+      "model": [
+        163,
+        382
+      ],
+      "SCR": [
+        166,
+        239,
+        324,
+        339,
+        379
+      ],
+      "developed": [
+        168
+      ],
+      "1-D": [
+        170
+      ],
+      "simulation": [
+        171
+      ],
+      "tool": [
+        172
+      ],
+      "GT-SUITE": [
+        173
+      ],
+      "key": [
+        176
+      ],
+      "sensitivity": [
+        177,
+        337
+      ],
+      "factors": [
+        178,
+        388
+      ],
+      "at": [
+        179,
+        377
+      ],
+      "temperatures,": [
+        182,
+        253
+      ],
+      "flow": [
+        185
+      ],
+      "rate": [
+        186
+      ],
+      "from": [
+        187
+      ],
+      "experimental": [
+        189,
+        395
+      ],
+      "testing.": [
+        190
+      ],
+      "Aftertreatment": [
+        191
+      ],
+      "conditions": [
+        192,
+        246
+      ],
+      "data": [
+        195
+      ],
+      "were": [
+        196,
+        217,
+        278
+      ],
+      "collected": [
+        197
+      ],
+      "using": [
+        198,
+        226
+      ],
+      "on-vehicle": [
+        199
+      ],
+      "NOx": [
+        200,
+        230,
+        272,
+        276,
+        320,
+        391
+      ],
+      "temperature": [
+        202
+      ],
+      "sensors": [
+        203,
+        231,
+        273
+      ],
+      "dedicated": [
+        205
+      ],
+      "FTIR": [
+        206,
+        242,
+        275
+      ],
+      "equipment": [
+        208
+      ],
+      "when": [
+        209
+      ],
+      "operation": [
+        212
+      ],
+      "reached": [
+        213,
+        268
+      ],
+      "Emissions": [
+        216
+      ],
+      "measured": [
+        218
+      ],
+      "either": [
+        219
+      ],
+      "upstream": [
+        220
+      ],
+      "or": [
+        221
+      ],
+      "downstream": [
+        222
+      ],
+      "FTIR.": [
+        228
+      ],
+      "On-vehicle": [
+        229
+      ],
+      "located": [
+        232
+      ],
+      "before": [
+        233
+      ],
+      "DOC": [
+        235,
+        295,
+        313
+      ],
+      "after": [
+        237,
+        265
+      ],
+      "supplemented": [
+        240
+      ],
+      "measurements.": [
+        243
+      ],
+      "low-load": [
+        245
+      ],
+      "led": [
+        247
+      ],
+      "relatively": [
+        249
+      ],
+      "low": [
+        250
+      ],
+      "leading": [
+        254
+      ],
+      "stabilization": [
+        256,
+        356
+      ],
+      "times": [
+        257
+      ],
+      "5-8": [
+        259
+      ],
+      "minutes": [
+        260
+      ],
+      "for": [
+        261,
+        305,
+        328,
+        358
+      ],
+      "full": [
+        263
+      ],
+      "steady-state.": [
+        269
+      ],
+      "onboard": [
+        271
+      ],
+      "results": [
+        277,
+        335,
+        383
+      ],
+      "found": [
+        279
+      ],
+      "comparable": [
+        282
+      ],
+      "within": [
+        283
+      ],
+      "range": [
+        285
+      ],
+      "uncertainty": [
+        287
+      ],
+      "instruments.": [
+        290
+      ],
+      "Temperature": [
+        291
+      ],
+      "rise": [
+        292
+      ],
+      "across": [
+        293,
+        322
+      ],
+      "50-60oC": [
+        297
+      ],
+      "case,": [
+        301
+      ],
+      "significantly": [
+        302
+      ],
+      "higher": [
+        303,
+        327
+      ],
+      "than": [
+        304,
+        330
+      ],
+      "only": [
+        308
+      ],
+      "case": [
+        309
+      ],
+      "(~10oC),": [
+        310
+      ],
+      "indicating": [
+        311
+      ],
+      "enhanced": [
+        312
+      ],
+      "activity": [
+        314
+      ],
+      "likely": [
+        315
+      ],
+      "H2": [
+        318
+      ],
+      "slip.": [
+        319
+      ],
+      "conversion": [
+        321,
+        392
+      ],
+      "slightly": [
+        326
+      ],
+      "diesel,": [
+        332
+      ],
+      "modelling": [
+        334
+      ],
+      "demonstrated": [
+        336
+      ],
+      "stored": [
+        342,
+        370
+      ],
+      "ammonia,": [
+        343
+      ],
+      "urea": [
+        344
+      ],
+      "dosing": [
+        345
+      ],
+      "rate,": [
+        346
+      ],
+      "NO2/NO": [
+        347,
+        375
+      ],
+      "ratio,": [
+        348
+      ],
+      "temperatures.": [
+        351
+      ],
+      "variability": [
+        353
+      ],
+      "time": [
+        357
+      ],
+      "attributed": [
+        362
+      ],
+      "differences": [
+        364
+      ],
+      "prior": [
+        366
+      ],
+      "operating": [
+        367,
+        396
+      ],
+      "condition,": [
+        368
+      ],
+      "ammonia": [
+        369
+      ],
+      "catalyst,": [
+        373
+      ],
+      "ratio": [
+        376
+      ],
+      "inlet.": [
+        380
+      ],
+      "showed": [
+        384
+      ],
+      "that": [
+        385
+      ],
+      "all": [
+        386
+      ],
+      "three": [
+        387
+      ],
+      "strongly": [
+        389
+      ]
+    },
+    "abstractSha256": "b2072a89188fa080e5ee93fe86592718582c312fde194ba4bd7ab3d705fb18a6",
+    "retrievedAt": "2026-12-08"
+  },
+  {
     "doi": "10.4271/2024-01-5041",
     "title": "Unified Diagnostics Off-board Tool Development Testing",
     "publisher": "SAE technical papers on CD-ROM/SAE technical paper series",
@@ -3095,440 +3970,6 @@
     },
     "abstractSha256": "f83ca7c32728e451b597d0de637317fd9974b5de12bb6aefd423cb25f2955b47",
     "retrievedAt": "2026-09-26"
-  },
-  {
-    "doi": "10.1115/1.4063473",
-    "title": "Data-Based On-Board Diagnostics for Diesel Engine NOx-Reduction Aftertreatment Systems",
-    "publisher": "ASME Letters in Dynamic Systems and Control",
-    "authors": [
-      "Atharva Tandale",
-      "Kaushal Kamal Jain",
-      "Peter H. Meckl"
-    ],
-    "institution": "Cummins (United States)",
-    "year": 2023,
-    "publishedDate": "2023-04-01",
-    "originalUrl": "https://doi.org/10.1115/1.4063473",
-    "metadataUrl": "https://api.openalex.org/works/W4386964365",
-    "abstractInvertedIndex": {
-      "The": [
-        0,
-        101
-      ],
-      "NOx": [
-        1
-      ],
-      "conversion": [
-        2
-      ],
-      "efficiency": [
-        3
-      ],
-      "of": [
-        4,
-        43,
-        80,
-        91,
-        99,
-        135,
-        138
-      ],
-      "a": [
-        5,
-        16,
-        65
-      ],
-      "combined": [
-        6
-      ],
-      "selective": [
-        7
-      ],
-      "catalytic": [
-        8
-      ],
-      "reduction": [
-        9
-      ],
-      "and": [
-        10,
-        122
-      ],
-      "ammonia": [
-        11
-      ],
-      "slip": [
-        12
-      ],
-      "catalyst": [
-        13,
-        48
-      ],
-      "(SCR-ASC)": [
-        14
-      ],
-      "in": [
-        15,
-        36,
-        104,
-        126
-      ],
-      "diesel": [
-        17
-      ],
-      "aftertreatment": [
-        18
-      ],
-      "(AT)": [
-        19
-      ],
-      "system": [
-        20
-      ],
-      "degrades": [
-        21
-      ],
-      "with": [
-        22,
-        64,
-        86
-      ],
-      "time.": [
-        23
-      ],
-      "A": [
-        24
-      ],
-      "novel": [
-        25
-      ],
-      "model-informed": [
-        26
-      ],
-      "data-driven": [
-        27
-      ],
-      "on-board": [
-        28
-      ],
-      "diagnostic": [
-        29
-      ],
-      "(OBD)": [
-        30
-      ],
-      "binary": [
-        31
-      ],
-      "classification": [
-        32,
-        63,
-        89,
-        106,
-        158
-      ],
-      "strategy": [
-        33
-      ],
-      "is": [
-        34
-      ],
-      "proposed": [
-        35
-      ],
-      "this": [
-        37
-      ],
-      "paper": [
-        38
-      ],
-      "to": [
-        39,
-        88
-      ],
-      "distinguish": [
-        40
-      ],
-      "an": [
-        41,
-        96
-      ],
-      "end": [
-        42
-      ],
-      "useful": [
-        44
-      ],
-      "life": [
-        45
-      ],
-      "(EUL)": [
-        46
-      ],
-      "SCR-ASC": [
-        47
-      ],
-      "from": [
-        49,
-        113
-      ],
-      "degreened": [
-        50
-      ],
-      "(DG)": [
-        51
-      ],
-      "ones.": [
-        52
-      ],
-      "An": [
-        53
-      ],
-      "optimized,": [
-        54
-      ],
-      "supervised": [
-        55
-      ],
-      "machine": [
-        56
-      ],
-      "learning": [
-        57
-      ],
-      "model": [
-        58
-      ],
-      "was": [
-        59,
-        93,
-        142
-      ],
-      "used": [
-        60,
-        75,
-        94,
-        143,
-        156
-      ],
-      "for": [
-        61,
-        76,
-        147,
-        157
-      ],
-      "the": [
-        62,
-        139,
-        160
-      ],
-      "calibrated": [
-        66
-      ],
-      "single-cell": [
-        67
-      ],
-      "three-state": [
-        68
-      ],
-      "continuous": [
-        69
-      ],
-      "stirred": [
-        70
-      ],
-      "tank": [
-        71
-      ],
-      "reactor": [
-        72
-      ],
-      "(CSTR)": [
-        73
-      ],
-      "observer": [
-        74
-      ],
-      "state": [
-        77
-      ],
-      "estimation.": [
-        78
-      ],
-      "Percentage": [
-        79
-      ],
-      "samples": [
-        81,
-        134
-      ],
-      "classified": [
-        82
-      ],
-      "as": [
-        83,
-        95,
-        144
-      ],
-      "EUL": [
-        84
-      ],
-      "(%EUL),": [
-        85
-      ],
-      "respect": [
-        87
-      ],
-      "boundary": [
-        90
-      ],
-      "50%,": [
-        92
-      ],
-      "objective": [
-        97
-      ],
-      "criterion": [
-        98
-      ],
-      "classification.": [
-        100,
-        148
-      ],
-      "method": [
-        102
-      ],
-      "resulted": [
-        103
-      ],
-      "87.5%": [
-        105
-      ],
-      "accuracy": [
-        107
-      ],
-      "when": [
-        108
-      ],
-      "tested": [
-        109
-      ],
-      "on": [
-        110
-      ],
-      "eight": [
-        111
-      ],
-      "day-files": [
-        112,
-        117
-      ],
-      "four": [
-        114
-      ],
-      "trucks": [
-        115,
-        153
-      ],
-      "(2": [
-        116
-      ],
-      "per": [
-        118
-      ],
-      "truck;": [
-        119
-      ],
-      "1": [
-        120,
-        123
-      ],
-      "DG": [
-        121
-      ],
-      "EUL)": [
-        124
-      ],
-      "operating": [
-        125,
-        161
-      ],
-      "real-world": [
-        127
-      ],
-      "on-road": [
-        128
-      ],
-      "conditions.": [
-        129
-      ],
-      "Each": [
-        130
-      ],
-      "day-file": [
-        131
-      ],
-      "had": [
-        132
-      ],
-      "∼86,000": [
-        133
-      ],
-      "data.": [
-        136
-      ],
-      "Mileage": [
-        137
-      ],
-      "same": [
-        140
-      ],
-      "truck": [
-        141
-      ],
-      "ground": [
-        145
-      ],
-      "truth": [
-        146
-      ],
-      "However,": [
-        149
-      ],
-      "mileage": [
-        150
-      ],
-      "across": [
-        151,
-        165
-      ],
-      "different": [
-        152
-      ],
-      "cannot": [
-        154
-      ],
-      "be": [
-        155
-      ],
-      "since": [
-        159
-      ],
-      "conditions": [
-        162
-      ],
-      "would": [
-        163
-      ],
-      "vary": [
-        164
-      ],
-      "trucks.": [
-        166
-      ]
-    },
-    "abstractSha256": "1c1bdbd6085cf28ae3b019fa0ed217f7a53ca3740f5fd284505ececdbec5b0fa",
-    "retrievedAt": "2026-11-25"
   },
   {
     "doi": "10.1016/j.geits.2023.100095",
