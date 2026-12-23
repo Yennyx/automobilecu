@@ -622,465 +622,6 @@
     "retrievedAt": "2026-10-03"
   },
   {
-    "doi": "10.2172/3016980",
-    "title": "Firmware Tampering Detection in Heavy-Duty Vehicles through J1939 CAN Analysis",
-    "publisher": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-    "authors": [
-      "Rima Asmar Awad",
-      "Joel Asiamah",
-      "Joseph Olatt"
-    ],
-    "institution": "Oak Ridge National Laboratory",
-    "year": 2026,
-    "publishedDate": "2026-02-01",
-    "originalUrl": "https://doi.org/10.2172/3016980",
-    "metadataUrl": "https://api.openalex.org/works/W7128295554",
-    "abstractInvertedIndex": {
-      "Modern": [
-        0
-      ],
-      "heavy-duty": [
-        1,
-        169
-      ],
-      "vehicles": [
-        2
-      ],
-      "rely": [
-        3
-      ],
-      "on": [
-        4
-      ],
-      "complex": [
-        5
-      ],
-      "networks": [
-        6
-      ],
-      "of": [
-        7,
-        130,
-        136,
-        157
-      ],
-      "Electronic": [
-        8
-      ],
-      "Control": [
-        9
-      ],
-      "Units": [
-        10
-      ],
-      "(ECUs)": [
-        11
-      ],
-      "that": [
-        12,
-        102
-      ],
-      "communicate": [
-        13
-      ],
-      "using": [
-        14
-      ],
-      "the": [
-        15,
-        33,
-        46,
-        52,
-        63,
-        128,
-        155
-      ],
-      "J1939": [
-        16,
-        53,
-        87
-      ],
-      "protocol.": [
-        17
-      ],
-      "While": [
-        18
-      ],
-      "this": [
-        19
-      ],
-      "system": [
-        20
-      ],
-      "makes": [
-        21
-      ],
-      "it": [
-        22,
-        30
-      ],
-      "easier": [
-        23
-      ],
-      "to": [
-        24,
-        35,
-        110,
-        127,
-        146,
-        164
-      ],
-      "update": [
-        25
-      ],
-      "and": [
-        26,
-        60,
-        77,
-        85,
-        92,
-        121,
-        141
-      ],
-      "configure": [
-        27
-      ],
-      "vehicle": [
-        28,
-        131,
-        170
-      ],
-      "components,": [
-        29
-      ],
-      "also": [
-        31
-      ],
-      "opens": [
-        32
-      ],
-      "door": [
-        34
-      ],
-      "serious": [
-        36
-      ],
-      "cybersecurity": [
-        37
-      ],
-      "risks": [
-        38
-      ],
-      "if": [
-        39
-      ],
-      "not": [
-        40
-      ],
-      "properly": [
-        41
-      ],
-      "secured.": [
-        42
-      ],
-      "This": [
-        43,
-        152
-      ],
-      "work": [
-        44,
-        153
-      ],
-      "investigates": [
-        45
-      ],
-      "potential": [
-        47
-      ],
-      "for": [
-        48
-      ],
-      "firmware": [
-        49,
-        113,
-        143,
-        160
-      ],
-      "tampering": [
-        50
-      ],
-      "through": [
-        51
-      ],
-      "communication": [
-        54
-      ],
-      "protocol,": [
-        55
-      ],
-      "which": [
-        56
-      ],
-      "enables": [
-        57
-      ],
-      "ECU": [
-        58,
-        112
-      ],
-      "configuration": [
-        59
-      ],
-      "reprogramming": [
-        61,
-        139
-      ],
-      "over": [
-        62
-      ],
-      "Controller": [
-        64
-      ],
-      "Area": [
-        65
-      ],
-      "Network": [
-        66
-      ],
-      "(CAN)": [
-        67
-      ],
-      "bus.": [
-        68
-      ],
-      "By": [
-        69
-      ],
-      "monitoring": [
-        70
-      ],
-      "CAN": [
-        71
-      ],
-      "traffic": [
-        72
-      ],
-      "during": [
-        73
-      ],
-      "legitimate": [
-        74
-      ],
-      "maintenance": [
-        75
-      ],
-      "operations": [
-        76
-      ],
-      "reverse-engineering": [
-        78
-      ],
-      "OEM": [
-        79
-      ],
-      "diagnostic": [
-        80
-      ],
-      "software,": [
-        81
-      ],
-      "we": [
-        82
-      ],
-      "identified": [
-        83
-      ],
-      "common": [
-        84
-      ],
-      "proprietary": [
-        86
-      ],
-      "message": [
-        88
-      ],
-      "identifiers,": [
-        89
-      ],
-      "authentication": [
-        90,
-        104,
-        161
-      ],
-      "patterns,": [
-        91
-      ],
-      "vulnerabilities": [
-        93
-      ],
-      "within": [
-        94
-      ],
-      "Unified": [
-        95
-      ],
-      "Diagnostic": [
-        96
-      ],
-      "Services": [
-        97
-      ],
-      "(UDS).": [
-        98
-      ],
-      "These": [
-        99
-      ],
-      "findings": [
-        100
-      ],
-      "demonstrate": [
-        101
-      ],
-      "inadequate": [
-        103
-      ],
-      "mechanisms": [
-        105
-      ],
-      "can": [
-        106
-      ],
-      "allow": [
-        107
-      ],
-      "malicious": [
-        108
-      ],
-      "actors": [
-        109
-      ],
-      "alter": [
-        111
-      ],
-      "or": [
-        114
-      ],
-      "disable": [
-        115
-      ],
-      "safety": [
-        116,
-        122
-      ],
-      "functions,": [
-        117
-      ],
-      "posing": [
-        118
-      ],
-      "severe": [
-        119
-      ],
-      "operational": [
-        120
-      ],
-      "risks.": [
-        123
-      ],
-      "Our": [
-        124
-      ],
-      "analysis": [
-        125
-      ],
-      "contributes": [
-        126
-      ],
-      "development": [
-        129
-      ],
-      "intrusion": [
-        132
-      ],
-      "detection": [
-        133
-      ],
-      "systems": [
-        134
-      ],
-      "capable": [
-        135
-      ],
-      "recognizing": [
-        137
-      ],
-      "abnormal": [
-        138
-      ],
-      "activity": [
-        140
-      ],
-      "future": [
-        142
-      ],
-      "fingerprinting": [
-        144
-      ],
-      "methods": [
-        145
-      ],
-      "verify": [
-        147
-      ],
-      "software": [
-        148
-      ],
-      "integrity": [
-        149
-      ],
-      "across": [
-        150,
-        162
-      ],
-      "ECUs.": [
-        151
-      ],
-      "highlights": [
-        154
-      ],
-      "importance": [
-        156
-      ],
-      "standardizing": [
-        158
-      ],
-      "secure": [
-        159
-      ],
-      "manufacturers": [
-        163
-      ],
-      "strengthen": [
-        165
-      ],
-      "cyber": [
-        166
-      ],
-      "resilience": [
-        167
-      ],
-      "in": [
-        168
-      ],
-      "systems.": [
-        171
-      ]
-    },
-    "abstractSha256": "3a431613aaaf32e2919d8f55d9ed0234e15b5d509967f092defd4d7e2e606b8a",
-    "retrievedAt": "2026-12-22"
-  },
-  {
     "doi": "10.1016/j.ejor.2026.05.046",
     "title": "Chance-constrained battery management for electric bus scheduling",
     "publisher": "European Journal of Operational Research",
@@ -2636,6 +2177,461 @@
     },
     "abstractSha256": "a6d44732ed8d189a6af1b728e8921bbba9fec8d35ae6c6571e9b01fe7c90bacf",
     "retrievedAt": "2026-09-26"
+  },
+  {
+    "doi": "10.3390/machines11020201",
+    "title": "Design and Implementation of SAE J1939 and Modbus Communication Protocols for Electric Vehicle",
+    "publisher": "Machines",
+    "authors": [
+      "Ahmad Alzahrani",
+      "Shriya Makarand Wangikar",
+      "Vairavasundaram Indragandhi"
+    ],
+    "institution": "Najran University",
+    "year": 2023,
+    "publishedDate": "2023-02-01",
+    "originalUrl": "https://doi.org/10.3390/machines11020201",
+    "metadataUrl": "https://api.openalex.org/works/W4318828824",
+    "abstractInvertedIndex": {
+      "The": [
+        0,
+        12,
+        25,
+        95,
+        116,
+        131
+      ],
+      "charging": [
+        1,
+        13,
+        26
+      ],
+      "station": [
+        2,
+        14,
+        27
+      ],
+      "has": [
+        3
+      ],
+      "a": [
+        4,
+        100,
+        171
+      ],
+      "vital": [
+        5
+      ],
+      "role": [
+        6
+      ],
+      "in": [
+        7
+      ],
+      "the": [
+        8,
+        49,
+        60,
+        63,
+        67,
+        74,
+        85,
+        90,
+        104,
+        120,
+        125,
+        160,
+        177,
+        186,
+        189,
+        193,
+        198
+      ],
+      "electric": [
+        9,
+        165,
+        190
+      ],
+      "vehicle": [
+        10,
+        117,
+        166,
+        191
+      ],
+      "sector.": [
+        11
+      ],
+      "provides": [
+        15
+      ],
+      "supply": [
+        16
+      ],
+      "(AC": [
+        17
+      ],
+      "or": [
+        18
+      ],
+      "DC)": [
+        19
+      ],
+      "to": [
+        20,
+        42,
+        102,
+        108,
+        124,
+        137,
+        141
+      ],
+      "vehicles": [
+        21
+      ],
+      "as": [
+        22
+      ],
+      "per": [
+        23
+      ],
+      "requirements.": [
+        24
+      ],
+      "infrastructure": [
+        28
+      ],
+      "includes": [
+        29
+      ],
+      "software": [
+        30
+      ],
+      "and": [
+        31,
+        37,
+        53,
+        66,
+        139,
+        154,
+        158,
+        164,
+        182,
+        192
+      ],
+      "hardware": [
+        32
+      ],
+      "that": [
+        33,
+        45,
+        106
+      ],
+      "ensure": [
+        34
+      ],
+      "energy": [
+        35
+      ],
+      "transfer": [
+        36
+      ],
+      "safety.": [
+        38
+      ],
+      "Communication": [
+        39
+      ],
+      "is": [
+        40,
+        107,
+        195,
+        200
+      ],
+      "mandatory": [
+        41
+      ],
+      "transmit": [
+        43
+      ],
+      "messages": [
+        44
+      ],
+      "contain": [
+        46
+      ],
+      "information": [
+        47,
+        105
+      ],
+      "from": [
+        48,
+        89
+      ],
+      "battery": [
+        50,
+        68,
+        121,
+        167
+      ],
+      "management": [
+        51,
+        69,
+        122,
+        168
+      ],
+      "system": [
+        52,
+        123,
+        169
+      ],
+      "charger.": [
+        54
+      ],
+      "This": [
+        55,
+        71
+      ],
+      "research": [
+        56
+      ],
+      "focuses": [
+        57
+      ],
+      "on": [
+        58,
+        84
+      ],
+      "implementing": [
+        59
+      ],
+      "communication": [
+        61,
+        81,
+        146,
+        156,
+        161,
+        199
+      ],
+      "between": [
+        62,
+        162,
+        188
+      ],
+      "charger": [
+        64,
+        80,
+        126,
+        132,
+        163,
+        194
+      ],
+      "controller": [
+        65,
+        75,
+        127
+      ],
+      "system.": [
+        70
+      ],
+      "paper": [
+        72,
+        150
+      ],
+      "adopts": [
+        73
+      ],
+      "area": [
+        76
+      ],
+      "network": [
+        77,
+        101
+      ],
+      "(CAN)": [
+        78
+      ],
+      "bus": [
+        79,
+        153,
+        179
+      ],
+      "protocol": [
+        82
+      ],
+      "based": [
+        83
+      ],
+      "SAE": [
+        86
+      ],
+      "J1939": [
+        87
+      ],
+      "standard": [
+        88
+      ],
+      "Society": [
+        91
+      ],
+      "of": [
+        92
+      ],
+      "Automotive": [
+        93
+      ],
+      "Engineers.": [
+        94
+      ],
+      "data": [
+        96
+      ],
+      "are": [
+        97
+      ],
+      "transmitted": [
+        98
+      ],
+      "over": [
+        99
+      ],
+      "facilitate": [
+        103
+      ],
+      "be": [
+        109
+      ],
+      "conveyed": [
+        110
+      ],
+      "by": [
+        111
+      ],
+      "an": [
+        112
+      ],
+      "electronic": [
+        113
+      ],
+      "control": [
+        114
+      ],
+      "unit.": [
+        115
+      ],
+      "communicates": [
+        118
+      ],
+      "via": [
+        119
+      ],
+      "using": [
+        128,
+        170,
+        202
+      ],
+      "CAN": [
+        129,
+        152,
+        178
+      ],
+      "communication.": [
+        130
+      ],
+      "power": [
+        133
+      ],
+      "modules": [
+        134
+      ],
+      "with": [
+        135
+      ],
+      "AC": [
+        136
+      ],
+      "DC": [
+        138,
+        140,
+        142
+      ],
+      "converters": [
+        143
+      ],
+      "uses": [
+        144
+      ],
+      "Modbus": [
+        145,
+        155,
+        183
+      ],
+      "protocol.": [
+        147
+      ],
+      "Therefore,": [
+        148
+      ],
+      "this": [
+        149
+      ],
+      "integrates": [
+        151
+      ],
+      "protocols": [
+        157
+      ],
+      "implements": [
+        159
+      ],
+      "cost-effective": [
+        172
+      ],
+      "Arduino": [
+        173
+      ],
+      "UNO": [
+        174
+      ],
+      "micro-controller.": [
+        175
+      ],
+      "Using": [
+        176
+      ],
+      "module": [
+        180,
+        184
+      ],
+      "(MCP2515)": [
+        181
+      ],
+      "(MAX485),": [
+        185
+      ],
+      "distance": [
+        187
+      ],
+      "increased.": [
+        196
+      ],
+      "Finally,": [
+        197
+      ],
+      "validated": [
+        201
+      ],
+      "PCAN": [
+        203
+      ],
+      "View": [
+        204
+      ],
+      "software.": [
+        205
+      ]
+    },
+    "abstractSha256": "2906f4b7805808cdf42a881e875a57546cdb93aa1555cb4a2c5fd541c4ec5adc",
+    "retrievedAt": "2026-12-23"
   },
   {
     "doi": "10.3390/en16196884",
